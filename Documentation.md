@@ -88,19 +88,23 @@ When Crystal Dock runs for the first time, a welcome dialog will be displayed. S
 
 # Components
 
-Crystal Dock supports the following components: Application Menu, Pager, Programs/Task Manager, Clock.
+Crystal Dock supports the following components:
+* Application Menu
+* Pager
+* Programs/Task Manager
+* Clock
 
 ## Application Menu
 
 ![Application Menu](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu.jpg)
 
-### Features
+### Application Menu features
 
 * Traditional cascading application menu, organized by categories
 * Search-as-you-type search box
-* Special menus/items such as Log Out
+* Special menu entries such as Session - Log Out
 
-### Application Menu Settings
+### Application Menu settings
 
 ![Application Menu Settings](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu-settings.jpg)
 
