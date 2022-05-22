@@ -28,3 +28,54 @@ Crystal Dock is written in C++ and depends on:
 - KWindowSystem as a high-level API to access the window system
 
 # How to install
+
+## Download and install from a binary package
+
+Currently there is a DEB package for the Debian distribution and its derivatives (Ubuntu, Mint etc) and a RPM package for Fedora/OpenSuSE distributions.
+
+To install the binary package, simply click on the package from the file manager to launch the default package installer. Or you can also use the command line (e.g. apt or dnf) to install it.
+
+After the installation, Crystal Dock can be launched from the Application Menu (Utilities category), or from the command line by running:
+```
+$ crystal-dock
+```
+
+## Build from the source code
+
+Dependencies development packages: to build from the source code, Qt5 and KWindowSystem development packages are required.
+- On Debian-based distributions, they can be installed by running:
+```
+$ sudo apt install extra-cmake-modules qtbase5-dev libkf5windowsystem-dev
+```
+- For Fedora, install the following packages: extra-cmake-modules qt5-devel kf5-kwindowsystem-devel
+
+To build, run:
+```
+$ mkdir -p build && cd build && cmake ../src
+$ make
+```
+
+To launch the program:
+```
+$ ./crystal-dock
+```
+
+To install, run:
+```
+$ sudo make install
+```
+
+After the installation, Crystal Dock can be launched from the Application Menu (Utilities category), or from the command line:
+```
+$ crystal-dock
+```
+
+To uninstall, run:
+```
+$ sudo make uninstall
+```
+
+To execute the automated tests, run:
+```
+$ make test
+```
