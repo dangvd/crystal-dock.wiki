@@ -82,7 +82,7 @@ $ make test
 
 # Initial set-up
 
-![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/welcome-dialog.jpg)
+![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/welcome.jpg)
 
 When Crystal Dock runs for the first time, a welcome dialog will be displayed. Select the features and the initial position of your first panel to start.
 
@@ -92,12 +92,19 @@ Crystal Dock supports the following components: Application Menu, Pager, Program
 
 ## Application Menu
 
-![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu.jpg)
+![Application Menu](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu.jpg)
 
-The Application Menu features:
+### Features
+
 * Traditional cascading application menu, organized by categories
 * Search-as-you-type search box
 * Special menus/items such as Log Out
+
+### Application Menu Settings
+
+![Application Menu Settings](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu-settings.jpg)
+
+Right-click on the Application Menu to bring up the context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
 
 ## Pager
 
