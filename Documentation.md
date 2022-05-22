@@ -92,9 +92,12 @@ Crystal Dock supports the following components: Application Menu, Pager, Program
 
 ## Application Menu
 
-Features:
-Traditional cascading application menu, organized by categories
-Special menus/items such as 
+![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu.jpg)
+
+The Application Menu features:
+* Traditional cascading application menu, organized by categories
+* Search-as-you-type search box
+* Special menus/items such as Log Out
 
 ## Pager
 
