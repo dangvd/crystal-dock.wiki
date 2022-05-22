@@ -92,6 +92,10 @@ Crystal Dock supports the following components: Application Menu, Pager, Program
 
 ## Application Menu
 
+Features:
+Traditional cascading application menu, organized by categories
+Special menus/items such as 
+
 ## Pager
 
 ## Programs/Task Manager
