@@ -127,10 +127,10 @@ The panel settings menu can be accessed from the (right-click) context menu of a
 
 ![Multiple Docks](https://github.com/dangvd/crystal-dock/raw/main/images/multiple-docks.jpg)
 
-There are 3 panel actions in the panel settings:
-* Add Panel: adds a new dock panel.
+There are 3 panel actions in the panel settings that allows the user to manage multiple docks:
+* Add Panel: adds a new dock panel. On the screenshot above, you can see 2 dock panels: the bottom one has all the components while the right one only has the launchers for some system commands (e.g. Log Out and Reboot).
 * Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
-* Remove Panel: removes the current panel.
+* Remove Panel: removes the current panel. You can only remove a panel if it's not the last one.
 
 ## Appearance settings
 
