@@ -108,7 +108,7 @@ Crystal Dock supports the following components:
 
 ![Application Menu Settings](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu-settings.jpg)
 
-Right-click on the Application Menu to bring up the context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
+Right-click on the Application Menu to bring up its context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
 
 ## Pager
 
@@ -129,5 +129,26 @@ Right click on a desktop icon on the pager, and select "Set Wallpaper for Deskto
 This will work even if the Desktop Environment does not support different wallpapers for different virtual desktops. Crystal Dock gets around it by updating the wallpaper whenever the user changes the virtual desktop.
 
 ## Programs/Task Manager
+
+![Programs/Task Manager](https://github.com/dangvd/crystal-dock/raw/main/images/programs-task-manager.jpg)
+
+### Programs/Task Manager features
+
+Each program is represented by an icon on the Programs/Task Manager section of the dock panel. You can use it to launch the program as well as manage its tasks (instances):
+* If there's no rounded square background around the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
+* If there's a rounded square background around the icon, some instances of the program are running. You can shift left click on the icon to launch a new instance. Left clicking will active the instances, and cycle through them in case of multiple instances.
+* The current active program has a brighter rounded square background.
+* You can pin a running task to make it always appear on the dock.
+* You can unpin a program to make it disappear if it has no instance running.
+
+### Program context menu
+
+![Programs Context Menu](https://github.com/dangvd/crystal-dock/raw/main/images/program-context-menu.jpg)
+
+Right-click on a program icon to bring up its context menu to:
+* Pin/unpin a program: as described above
+* Launch a new instance: you can also simply click on the program icon (if no instance is running) or shift-click on the program icon (if it has some instance running) to launch a new instance
+* Edit the program launchers: from here you can re-order the launchers, or add a special launcher (e.g. Lock the screen), or delete the launchers.
+* Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
 ## Clock
