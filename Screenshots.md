@@ -26,3 +26,7 @@ Clock
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)  
 Panel settings
+
+![Multiple Docks](https://github.com/dangvd/crystal-dock/raw/main/images/multiple-docks.jpg)  Multiple docks
+
+![Appearance Settings](https://github.com/dangvd/crystal-dock/raw/main/images/appearance-settings.jpg)  Appearance settings
