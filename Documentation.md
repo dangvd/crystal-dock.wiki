@@ -10,7 +10,7 @@ Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on
 - Supported components: Application Menu, Pager, Programs/Task Manager, Clock
 - Multiple docks support
 - Integration with various desktop environments (KDE Plasma, GNOME, XFCE, MATE, Cinnamon, LXQt): special menu entries (e.g. Log Out), specific default launchers, setting wallpapers
-- Support for separate wallpapers for separate virtual desktops
+- Support for setting different wallpapers for different virtual desktops
 - Separate configs for separate desktop environments
 
 ## Recommended icon theme
@@ -111,6 +111,22 @@ Crystal Dock supports the following components:
 Right-click on the Application Menu to bring up the context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
 
 ## Pager
+
+![Pager](https://github.com/dangvd/crystal-dock/raw/main/images/pager.jpg)
+
+### Pager features
+
+* Clicking on a virtual desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
+* Can set different wallpapers for different virtual desktops
+* If individual wallpapers are set, the icons will be the mini version of the wallpapers
+
+### Set different wallpapers for different virtual desktops
+
+![Pager Wallpaper Settings](https://github.com/dangvd/crystal-dock/raw/main/images/pager-wallpaper-settings.jpg)
+
+Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
+
+This will work even if the Desktop Environment does not support different wallpapers for different virtual desktops. Crystal Dock gets around it by updating the wallpaper whenever the user changes the virtual desktop.
 
 ## Programs/Task Manager
 
