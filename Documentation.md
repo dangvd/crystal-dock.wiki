@@ -125,6 +125,8 @@ The panel settings menu can be accessed from the (right-click) context menu of a
 
 ## Panel actions
 
+![Multiple Docks](https://github.com/dangvd/crystal-dock/raw/main/images/multiple-docks.jpg)
+
 There are 3 panel actions in the panel settings:
 * Add Panel: adds a new dock panel.
 * Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
