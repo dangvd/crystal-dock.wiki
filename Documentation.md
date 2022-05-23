@@ -121,4 +121,14 @@ Features:
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)
 
-The panel settings can be accessed from the (right-click) context menu of any component.
+The panel settings menu can be accessed from the (right-click) context menu of any component. From here you can access various actions:
+* Add Panel: adds a new dock panel.
+* Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
+* Remove Panel: removes the current panel.
+* Appearance Settings: adjusts the appearance of the dock panel (see the section below for details).
+* Position: sets the position of the dock panel to either Top, Bottom, Left, Right of the screen.
+* Visibility: sets the visibility of the dock panel. There are 5 visibility options: Always Visible, Auto Hide, Windows Can Cover, Windows Can Cover (Quiet) and Windows Go Below:
+** Always Visible: the dock is always visible and reserves part of the screen for itself.
+** Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
+** Windows Can Cover (i.e. Intellihide): allows maximized windows to cover a dock panel. If covered, the dock panel will show itself when the user moves the mouse to the edge of the screen that the dock resides.
+** Windows Go Below: doesn't reserve screen space but maximized windows will go below a dock, unless the window is set to "Keep Above Others"
