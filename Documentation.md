@@ -121,7 +121,7 @@ Features:
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)
 
-The panel settings menu can be accessed from the (right-click) context menu of any component. From here you can access various actions.
+The panel settings menu can be accessed from the (right-click) context menu of any component. From here you can access various actions. For details see the sub-sections below.
 
 ## Panel actions
 
@@ -169,4 +169,8 @@ This will exit the dock program.
 
 ## Screen
 
-If there are multiple screens, this action will be displayed to allow the user to select the screen the dock panel resides on. 
+If there are multiple screens, this action will be displayed to allow the user to select the screen the dock panel resides on.
+
+# Config location
+
+If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock
