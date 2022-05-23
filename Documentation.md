@@ -110,3 +110,8 @@ Right-click on a program icon to bring up its context menu to:
 * Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
 ## Clock
+
+![Clock](https://github.com/dangvd/crystal-dock/raw/main/images/clock.jpg)
+
+* Left click on the clock shows the calendar
+* Right click on the clock shows the clock's context menu with settings for 24/12 clock format, font size and font family.
