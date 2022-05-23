@@ -121,14 +121,46 @@ Features:
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)
 
-The panel settings menu can be accessed from the (right-click) context menu of any component. From here you can access various actions:
+The panel settings menu can be accessed from the (right-click) context menu of any component. From here you can access various actions.
+
+## Panel actions
+
+There are 3 panel actions in the panel settings:
 * Add Panel: adds a new dock panel.
 * Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
 * Remove Panel: removes the current panel.
-* Appearance Settings: adjusts the appearance of the dock panel (see the section below for details).
-* Position: sets the position of the dock panel to either Top, Bottom, Left, Right of the screen.
-* Visibility: sets the visibility of the dock panel. There are 5 visibility options: Always Visible, Auto Hide, Windows Can Cover, Windows Can Cover (Quiet) and Windows Go Below:
-** Always Visible: the dock is always visible and reserves part of the screen for itself.
-** Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
-** Windows Can Cover (i.e. Intellihide): allows maximized windows to cover a dock panel. If covered, the dock panel will show itself when the user moves the mouse to the edge of the screen that the dock resides.
-** Windows Go Below: doesn't reserve screen space but maximized windows will go below a dock, unless the window is set to "Keep Above Others"
+
+## Appearance settings
+
+![Appearance Settings](https://github.com/dangvd/crystal-dock/raw/main/images/appearance-settings.jpg)
+
+This dialog allows the user to change various settings such as minimum/maximum icon size, background color, background transparency level, etc. The appearance settings will apply to all the dock panels.
+
+## Position
+
+This action sets the position of the dock panel to either Top, Bottom, Left, Right of the screen.
+
+## Visibility
+
+This action sets the visibility of the dock panel. There are 5 visibility options: Always Visible, Auto Hide, Windows Can Cover, Windows Can Cover (Quiet) and Windows Go Below:
+* Always Visible: the dock is always visible and reserves part of the screen for itself.
+* Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
+* Windows Can Cover (i.e. Intellihide): allows maximized windows to cover a dock panel. If covered, the dock panel will show itself when the user moves the mouse to the edge of the screen that the dock resides.
+* Windows Can Cover (Quiet): the windows will completely cover the dock and the dock will not be activated if the user moves the mouse to that edge of the screen. The only way to see it is to resize/minimize the covering windows to uncover the dock. The benefit of this mode over the previous mode is to prevent activating the dock accidentally, thus having complete control of when to activate it.
+* Windows Go Below: doesn't reserve screen space but maximized windows will go below a dock, unless the window is set to "Keep Above Others".
+
+## Optional features
+
+This allows the user to turn on/off optional components of the dock panel: Application Menu, Pager, Task Manager, Clock.
+
+## Online documentation
+
+This action opens this documentation page in the web browser.
+
+## About Crystal Dock
+
+This action shows a simple About dialog with information on the version of the dock that the user is using, as well as the author and license.
+
+# Exit
+
+This will exit the dock program.
