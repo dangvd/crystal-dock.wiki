@@ -5,6 +5,7 @@ The dock panel
 The application menu
 
 ![Application Menu Settings](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu-settings.jpg)
+
 Application menu settings
 
 ![Pager](https://github.com/dangvd/crystal-dock/raw/main/images/pager.jpg)
