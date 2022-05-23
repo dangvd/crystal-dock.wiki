@@ -161,6 +161,10 @@ This action opens this documentation page in the web browser.
 
 This action shows a simple About dialog with information on the version of the dock that the user is using, as well as the author and license.
 
-# Exit
+## Exit
 
 This will exit the dock program.
+
+## Screen
+
+If there are multiple screens, this action will be displayed to allow the user to select the screen the dock panel resides on. 
