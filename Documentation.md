@@ -117,7 +117,7 @@ Features:
 * Left click on the clock shows the calendar
 * Right click on the clock shows the clock's context menu with settings for 24/12 clock format, font size and font family.
 
-## Panel settings
+# Panel settings
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)
 
