@@ -25,11 +25,11 @@ Crystal Dock is licensed under the GNU General Public License v3.0
 
 ## Download and install from a binary package
 
-Currently there is a DEB package for the Debian distribution and its derivatives (Ubuntu, Mint etc) and a RPM package for Fedora/OpenSuSE distributions. They can be downloaded from the [Releases](https://github.com/dangvd/crystal-dock/releases) page.
+If there's a binary package (DEB/RPM), it's preferable to use it to install: see the [Releases](https://github.com/dangvd/crystal-dock/releases) page.
 
 To install the binary package, simply click on the package from the file manager to launch the default package installer. Or you can also use the command line (e.g. apt or dnf) to install it.
 
-After the installation, Crystal Dock can be launched from the Application Menu (Utilities category), or from the command line by running:
+After the installation, Crystal Dock can be launched from the Application Menu (Utilities/Accessories category), or from the command line by running:
 ```
 $ crystal-dock
 ```
