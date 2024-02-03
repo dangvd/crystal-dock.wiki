@@ -177,6 +177,6 @@ If you want to examine Crystal Dock's configs in the file manager, the location 
 
 # Troubleshooting
 
-1. Graphical issue: There is a black border around the dock whenever the mouse moves on it
+**Graphical issue:** There is a black border around the dock whenever the mouse moves on it.
 
 This is due to lack of a compositor in the window manager. For example, if you use Openbox as your window manager in LXQt, you need a compositor such as Xcompmgr.
