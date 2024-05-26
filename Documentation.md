@@ -144,12 +144,9 @@ This action sets the position of the dock panel to either Top, Bottom, Left, Rig
 
 ## Visibility
 
-This action sets the visibility of the dock panel. There are 5 visibility options: Always Visible, Auto Hide, Windows Can Cover, Windows Can Cover (Quiet) and Windows Go Below:
+This action sets the visibility of the dock panel. There are 2 visibility options: Always Visible and Auto Hide:
 * Always Visible: the dock is always visible and reserves part of the screen for itself.
 * Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
-* Windows Can Cover (i.e. Intellihide): allows maximized windows to cover a dock panel. If covered, the dock panel will show itself when the user moves the mouse to the edge of the screen that the dock resides.
-* Windows Can Cover (Quiet): the windows will completely cover the dock and the dock will not be activated if the user moves the mouse to that edge of the screen. The only way to see it is to resize/minimize the covering windows to uncover the dock. The benefit of this mode over the previous mode is to prevent activating the dock accidentally, thus having complete control of when to activate it.
-* Windows Go Below: doesn't reserve screen space but maximized windows will go below a dock, unless the window is set to "Keep Above Others".
 
 ## Optional features
 
@@ -170,13 +167,14 @@ This will exit the dock program.
 ## Screen
 
 If there are multiple screens, this action will be displayed to allow the user to select the screen the dock panel resides on.
+Notes: currently not working in v2.0
 
 # Config location
 
-If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock
+If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2.0 and $HOME/.crystal-dock for v1.0
 
 # Troubleshooting
 
-**Graphical issue:** There is a black border around the dock whenever the mouse moves on it.
+**Graphical issue (v1.0):** There is a black border around the dock whenever the mouse moves on it.
 
 This is due to lack of a compositor in the window manager. For example, if you use Openbox as your window manager in LXQt, you need a compositor such as Xcompmgr.
