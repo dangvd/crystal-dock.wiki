@@ -4,4 +4,4 @@ For documentation, please visit [Documentation](https://github.com/dangvd/crysta
 
 For screenshots, please visit [Screenshots](https://github.com/dangvd/crystal-dock/wiki/Screenshots).
 
-More info about [author & contributors](https://github.com/dangvd/crystal-dock/wiki/Author-&-Contributors)
+More info about [Author & Contributors](https://github.com/dangvd/crystal-dock/wiki/Author-&-Contributors).
