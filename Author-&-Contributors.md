@@ -9,6 +9,5 @@ You can contact me at my email: dangvd at gmail.com
 **Contributors**
 
 * [lomaster](https://github.com/factrc): Fixed [a high DPI bug](https://github.com/dangvd/crystal-dock/issues/32)
-
-
+* [Ludgie](https://github.com/ludg1e): Fixed [a QDBus Fedora bug](https://github.com/dangvd/crystal-dock/issues/41)
 
