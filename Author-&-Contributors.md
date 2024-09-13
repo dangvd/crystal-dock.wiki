@@ -4,6 +4,8 @@ Viet Dang (Vietnamese: Đặng Việt Dũng)
 
 I am a British Vietnamese programmer, currently working at Google UK, London, UK.
 
+My hobbies include programming and [making music](https://dannyvye.com).
+
 You can contact me at my email: dangvd at gmail.com
 
 **Contributors**
