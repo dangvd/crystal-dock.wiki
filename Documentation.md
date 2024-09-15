@@ -167,7 +167,6 @@ This will exit the dock program.
 ## Screen
 
 If there are multiple screens, this action will be displayed to allow the user to select the screen the dock panel resides on.
-Notes: currently not working in v2.0
 
 # Config location
 
