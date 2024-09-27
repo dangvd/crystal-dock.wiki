@@ -7,6 +7,7 @@ Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on
 ## Main features
 
 - Smooth parabolic zooming and translucent effect
+- Two dock styles: Glass 3D and Flat 2D
 - Supported components: Application Menu, Pager, Programs/Task Manager, Clock
 - Multiple docks support
 - Integration with various desktop environments: special menu entries (e.g. Log Out), specific default launchers, setting wallpapers
@@ -15,7 +16,9 @@ Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on
 
 ## Recommended icon theme
 
-A good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
+For Glass 3D style, a good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
+
+For Flat 2D style, use something like Mkos-Big-Sur.
 
 ## License
 
@@ -42,7 +45,7 @@ See [Build from the source code](https://github.com/dangvd/crystal-dock#build-fr
 
 ![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/welcome.jpg)
 
-When Crystal Dock runs for the first time, a welcome dialog will be displayed. Select the features and the initial position of your first panel to start.
+When Crystal Dock runs for the first time, a welcome dialog will be displayed. Select the initial features, style, and position of your first panel to start.
 
 # Components
 
@@ -131,6 +134,10 @@ There are 3 panel actions in the panel settings that allows the user to manage m
 * Add Panel: adds a new dock panel. On the screenshot above, you can see 2 dock panels: the bottom one has all the components while the right one only has the launchers for some system commands (e.g. Log Out and Reboot).
 * Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
 * Remove Panel: removes the current panel. You can only remove a panel if it's not the last one.
+
+## Dock styles
+
+The user can switch between the Glass 3D style and the Flat 2D style. Also they can turn floating panel on/off.
 
 ## Appearance settings
 
