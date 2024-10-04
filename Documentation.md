@@ -177,7 +177,7 @@ If there are multiple screens, this action will be displayed to allow the user t
 
 # Config location
 
-If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2.x and $HOME/.crystal-dock for v1.x
+If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2 and $HOME/.crystal-dock for v1.
 
 # Troubleshooting
 
