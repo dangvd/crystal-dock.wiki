@@ -13,4 +13,4 @@ You can contact me at my email: dangvd at gmail.com
 * [lomaster](https://github.com/factrc): Fixed [a high DPI bug](https://github.com/dangvd/crystal-dock/issues/32)
 * [Ludgie](https://github.com/ludg1e): Fixed [a QDBus Fedora bug](https://github.com/dangvd/crystal-dock/issues/41)
 * [dwconsulting](https://github.com/dwconsulting): Helped with fixing [App Id matching bug](https://github.com/dangvd/crystal-dock/issues/56)
-
+* [Herzenschein](https://github.com/herzenschein): Updated CMake build/install instructions
