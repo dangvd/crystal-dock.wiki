@@ -2,12 +2,14 @@
 
 # What is Crystal Dock
 
-Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on attractive user interface, being simple and easy to use, and cross-desktop support.
+Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on attractive user interface, being simple and easy to use and customize, and cross-desktop support.
+
+The current version (version 2) supports KDE Plasma 6 on Wayland. Other desktop environments will be considered when they run on Wayland and provide sufficient APIs. The previous version (version 1) supports KDE Plasma 5, GNOME, LXQt, Cinnamon and MATE on X11.
 
 ## Main features
 
 - Smooth parabolic zooming and translucent effect
-- Two dock styles: Glass 3D and Flat 2D
+- Three visual styles: Glass 3D, Flat 2D and Metal 2D
 - Supported components: Application Menu, Pager, Programs/Task Manager, Clock
 - Multiple docks support
 - Integration with various desktop environments: special menu entries (e.g. Log Out), specific default launchers, setting wallpapers
@@ -16,7 +18,7 @@ Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on
 
 ## Recommended icon theme
 
-For Glass 3D style, a good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
+For Glass 3D / Metal 2D style, a good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
 
 For Flat 2D style, use something like Mkos-Big-Sur.
 
@@ -96,20 +98,19 @@ This will work even if the Desktop Environment does not support different wallpa
 ### Programs/Task Manager features
 
 Each program is represented by an icon on the Programs/Task Manager section of the dock panel. You can use it to launch the program as well as manage its tasks (instances):
-* If there's no rounded square background around the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
-* If there's a rounded square background around the icon, some instances of the program are running. You can shift left click on the icon to launch a new instance. Left clicking will active the instances, and cycle through them in case of multiple instances.
-* The current active program has a brighter rounded square background.
+* If there's no visual indicator next to the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
+* If there's a visual indicator, some instances of the program are running. The dock indicates the number of running tasks as 1, 2, 3 or 4+. You can shift left click on the icon to launch a new instance. Left clicking will active the instances, and cycle through them in case of multiple instances.
+* The dock also indicates the current active task.
 * You can pin a running task to make it always appear on the dock.
 * You can unpin a program to make it disappear if it has no instance running.
 
 ### Program context menu
 
-![Programs Context Menu](https://github.com/dangvd/crystal-dock/raw/main/images/program-context-menu.jpg)
-
 Right-click on a program icon to bring up its context menu to:
 * Pin/unpin a program: as described above
 * Launch a new instance: you can also simply click on the program icon (if no instance is running) or shift-click on the program icon (if it has some instance running) to launch a new instance
-* Edit the program launchers: from here you can re-order the launchers, or add a special launcher (e.g. Lock the screen), or delete the launchers.
+* Edit the program launchers: from here you can re-order the launchers, add a special launcher (e.g. Lock the screen), or delete the launchers. You can also drag-and-drop from Crystal Dock / Plasma application list to Edit Launchers dialog to add new launchers
+![Edit Launchers](https://github.com/dangvd/crystal-dock/raw/main/images/edit-launchers.jpg)
 * Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
 ## Clock
