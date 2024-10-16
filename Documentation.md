@@ -45,8 +45,6 @@ See [Build from the source code](https://github.com/dangvd/crystal-dock#build-fr
 
 # Initial set-up
 
-![Welcome Dialog](https://github.com/dangvd/crystal-dock/raw/main/images/welcome.jpg)
-
 When Crystal Dock runs for the first time, a welcome dialog will be displayed. Select the initial features, style, and position of your first panel to start.
 
 # Components
@@ -69,13 +67,9 @@ Crystal Dock supports the following components:
 
 ### Application Menu settings
 
-![Application Menu Settings](https://github.com/dangvd/crystal-dock/raw/main/images/application-menu-settings.jpg)
-
 Right-click on the Application Menu to bring up its context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
 
 ## Pager
-
-![Pager](https://github.com/dangvd/crystal-dock/raw/main/images/pager.jpg)
 
 ### Pager features
 
@@ -85,15 +79,11 @@ Right-click on the Application Menu to bring up its context menu, from there you
 
 ### Set different wallpapers for different virtual desktops
 
-![Pager Wallpaper Settings](https://github.com/dangvd/crystal-dock/raw/main/images/pager-wallpaper-settings.jpg)
-
 Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
 
 This will work even if the Desktop Environment does not support different wallpapers for different virtual desktops. Crystal Dock gets around it by updating the wallpaper whenever the user changes the virtual desktop.
 
 ## Programs/Task Manager
-
-![Programs/Task Manager](https://github.com/dangvd/crystal-dock/raw/main/images/programs-task-manager.jpg)
 
 ### Programs/Task Manager features
 
@@ -114,8 +104,6 @@ Right-click on a program icon to bring up its context menu to:
 * Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
 ## Clock
-
-![Clock](https://github.com/dangvd/crystal-dock/raw/main/images/clock.jpg)
 
 Features:
 * Left click on the clock shows the calendar
