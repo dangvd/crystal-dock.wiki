@@ -126,7 +126,9 @@ There are 3 panel actions in the panel settings that allows the user to manage m
 
 ## Dock styles
 
-The user can switch between the Glass 3D style and the Flat 2D style. Also they can turn floating panel on/off.
+The user can switch between Glass 3D, Flat 2D and Metal 2D style. Also they can turn floating panel on/off.
+
+For aesthetic reasons, in Glass 3D style, the dock only appears 3D in Bottom position.
 
 ## Appearance settings
 
@@ -140,9 +142,10 @@ This action sets the position of the dock panel to either Top, Bottom, Left, Rig
 
 ## Visibility
 
-This action sets the visibility of the dock panel. There are 2 visibility options: Always Visible and Auto Hide:
+This action sets the visibility of the dock panel. There are 3 visibility options: Always Visible, Auto Hide and Always On Top:
 * Always Visible: the dock is always visible and reserves part of the screen for itself.
 * Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
+* Always On Top: the dock is always visible but does not reserve any part of the screen for itself.
 
 ## Optional features
 
