@@ -124,7 +124,7 @@ There are 3 panel actions in the panel settings that allows the user to manage m
 * Clone Panel: clones the current dock panel, i.e., adds a new one that is exactly like the current one. This is useful, for example, when you have multiple screens and want to duplicate the current dock on all of them.
 * Remove Panel: removes the current panel. You can only remove a panel if it's not the last one.
 
-## Dock styles
+## Visual styles
 
 The user can switch between Glass 3D, Flat 2D and Metal 2D style. Also they can turn floating panel on/off.
 
