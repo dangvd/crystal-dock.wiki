@@ -142,8 +142,9 @@ This action sets the position of the dock panel to either Top, Bottom, Left, Rig
 
 ## Visibility
 
-This action sets the visibility of the dock panel. There are 3 visibility options: Always Visible, Auto Hide and Always On Top:
+This action sets the visibility of the dock panel. There are 4 visibility options: Always Visible, Intelligent Auto Hide, Auto Hide and Always On Top:
 * Always Visible: the dock is always visible and reserves part of the screen for itself.
+* Intelligent Auto Hide: the dock hides itself when there's a window covering it or there's a maximized window.
 * Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
 * Always On Top: the dock is always visible but does not reserve any part of the screen for itself.
 
