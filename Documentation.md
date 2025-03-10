@@ -172,8 +172,11 @@ If there are multiple screens, this action will be displayed to allow the user t
 
 If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2 and $HOME/.crystal-dock for v1.
 
-# Troubleshooting
+# Known issues and work-around
 
-**Graphical issue (v1.0):** There is a black border around the dock whenever the mouse moves on it.
+1. When using a Kvantum theme, there is a big blur rectangular area around the dock
 
-This is due to lack of a compositor in the window manager. For example, if you use Openbox as your window manager in LXQt, you need a compositor such as Xcompmgr.
+Disabling this option in Kvantum settings should fix the problem:
+Blur explicitly translucent windows
+
+You need to restart the dock for the change to take effect.
