@@ -9,7 +9,7 @@ The current version (version 2) supports KDE Plasma 6 and LXQt (KWin) on Wayland
 ## Main features
 
 - Smooth parabolic zooming and translucent effect
-- Three visual styles: Glass 3D, Flat 2D and Metal 2D
+- Four visual styles: Glass 3D, Glass 2D, Flat 2D and Metal 2D with various appearance settings
 - Supported components: Application Menu, Pager, Programs/Task Manager, Clock
 - Multiple docks support
 - Integration with various desktop environments: special menu entries (e.g. Log Out), specific default launchers, setting wallpapers
@@ -18,7 +18,7 @@ The current version (version 2) supports KDE Plasma 6 and LXQt (KWin) on Wayland
 
 ## Recommended icon theme
 
-For Glass 3D / Metal 2D style, a good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
+For Glass 3D / Glass 2D / Metal 2D style, a good icon theme to use with Crystal Dock is the Crystal Remix icon theme: https://github.com/dangvd/crystal-remix-icon-theme
 
 For Flat 2D style, use something like Mkos-Big-Sur.
 
@@ -91,6 +91,7 @@ Each program is represented by an icon on the Programs/Task Manager section of t
 * If there's no visual indicator next to the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
 * If there's a visual indicator, some instances of the program are running. The dock indicates the number of running tasks as 1, 2, 3 or 4+. You can shift left click on the icon to launch a new instance. Left clicking will active the instances, and cycle through them in case of multiple instances.
 * The dock also indicates the current active task.
+* There's an option in Task Manager Settings to set "group tasks by application" On/Off. The default is On. If it's set to Off and if an application has more than one task, each task will have its own icon on the dock and each icon will have the first letter of the window title drawing on it to help distinguish them.
 * You can pin a running task to make it always appear on the dock.
 * You can unpin a program to make it disappear if it has no instance running.
 
@@ -99,7 +100,7 @@ Each program is represented by an icon on the Programs/Task Manager section of t
 Right-click on a program icon to bring up its context menu to:
 * Pin/unpin a program: as described above
 * Launch a new instance: you can also simply click on the program icon (if no instance is running) or shift-click on the program icon (if it has some instance running) to launch a new instance
-* Edit the program launchers: from here you can re-order the launchers, add a special launcher (e.g. Lock the screen), or delete the launchers. You can also drag-and-drop from Crystal Dock / Plasma application list to Edit Launchers dialog to add new launchers
+* Edit the program launchers: from here you can re-order the launchers, add a special launcher (e.g. Lock the screen), or delete the launchers. You can also drag-and-drop from Crystal Dock / Plasma / LXQt application list to Edit Launchers dialog to add new launchers
 ![Edit Launchers](https://github.com/dangvd/crystal-dock/raw/main/images/edit-launchers.jpg)
 * Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
