@@ -172,17 +172,3 @@ If there are multiple screens, this action will be displayed to allow the user t
 # Config location
 
 If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2 and $HOME/.crystal-dock for v1.
-
-# Known issues and work-around
-
-1. When using a Kvantum theme, there is a big blur rectangular area around the dock
-
-Disabling this option in Kvantum settings should fix the problem:
-Blur explicitly translucent windows
-
-You need to restart the dock for the change to take effect.
-
-2. How to turn off zooming (magnification) ?
-
-This can be done by setting the minimum icon size and the maximum icon size (in the Appearance Settings dialog) to the same value.
-
