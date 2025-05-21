@@ -66,20 +66,6 @@ Crystal Dock supports the following components:
 
 Right-click on the Application Menu to bring up its context menu, from there you can access the Application Menu Settings dialog. You can then set the name, icon size, font size and background transparency.
 
-## Pager
-
-### Pager features
-
-* Clicking on a virtual desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
-* Can set different wallpapers for different virtual desktops
-* If individual wallpapers are set, the icons will be the mini version of the wallpapers
-
-### Set different wallpapers for different virtual desktops
-
-Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
-
-This will work even if the Desktop Environment does not support different wallpapers for different virtual desktops. Crystal Dock gets around it by updating the wallpaper whenever the user changes the virtual desktop.
-
 ## Programs/Task Manager
 
 ### Programs/Task Manager features
@@ -107,6 +93,22 @@ Features:
 * Left click on the clock shows the calendar
 * Right click on the clock shows the clock's context menu with settings for 24/12 clock format, font size and font family.
 
+## Pager
+
+On KDE Plasma 6 and LXQt (KWin), the Pager component is also supported.
+
+### Pager features
+
+* Clicking on a virtual desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
+* Can set different wallpapers for different virtual desktops
+* If individual wallpapers are set, the icons will be the mini version of the wallpapers
+
+### Set different wallpapers for different virtual desktops
+
+Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
+
+This will work even if the Desktop Environment does not support different wallpapers for different virtual desktops. Crystal Dock gets around it by updating the wallpaper whenever the user changes the virtual desktop.
+
 # Panel settings
 
 ![Panel Settings](https://github.com/dangvd/crystal-dock/raw/main/images/panel-settings.jpg)
@@ -124,7 +126,7 @@ There are 3 panel actions in the panel settings that allows the user to manage m
 
 ## Visual styles
 
-The user can switch between Glass 3D, Flat 2D and Metal 2D style. Also they can turn floating panel on/off.
+The user can switch between Glass 3D, Glass 3D, Flat 2D and Metal 2D style. Also they can turn floating panel on/off.
 
 For aesthetic reasons, in Glass 3D style, the dock only appears 3D in Bottom position.
 
@@ -140,15 +142,15 @@ This action sets the position of the dock panel to either Top, Bottom, Left, Rig
 
 ## Visibility
 
-This action sets the visibility of the dock panel. There are 4 visibility options: Always Visible, Intelligent Auto Hide, Auto Hide and Always On Top:
+This action sets the visibility of the dock panel. The visibility options are: Always Visible, Auto Hide, Always On Top and (on KDE Plasma 6 and LXQt-KWin) Intelligent Auto Hide:
 * Always Visible: the dock is always visible and reserves part of the screen for itself.
-* Intelligent Auto Hide: the dock hides itself when there's a window covering it or there's a maximized window.
 * Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
 * Always On Top: the dock is always visible but does not reserve any part of the screen for itself.
+* Intelligent Auto Hide: the dock hides itself when there's a window covering it or there's a maximized window.
 
 ## Optional features
 
-This allows the user to turn on/off optional components of the dock panel: Application Menu, Pager, Task Manager, Clock.
+This allows the user to turn on/off optional components of the dock panel: Application Menu, Task Manager, Clock and (if supported) Pager.
 
 ## Online documentation
 
