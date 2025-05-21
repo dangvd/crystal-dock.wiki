@@ -48,9 +48,9 @@ When Crystal Dock runs for the first time, a welcome dialog will be displayed. S
 
 Crystal Dock supports the following components:
 * Application Menu
-* Pager
 * Programs/Task Manager
 * Clock
+* Pager: only on KDE Plasma 6 and LXQt (KWin)
 
 ## Application Menu
 
