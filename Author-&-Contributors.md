@@ -15,3 +15,4 @@ You can contact me at my email: dangvd at gmail.com
 * [dwconsulting](https://github.com/dwconsulting): Helped with fixing [App Id matching bug](https://github.com/dangvd/crystal-dock/issues/56) and adding build dependencies on Fedora
 * [Herzenschein](https://github.com/herzenschein): Updated CMake build/install instructions
 * [Attacktive](https://github.com/Attacktive): Added [bouncing launcher icon animation effect](https://github.com/dangvd/crystal-dock/issues/116)
+* [drbytes](https://github.com/drbytes): Added core part of [Trashcan support](https://github.com/dangvd/crystal-dock/issues/106)
