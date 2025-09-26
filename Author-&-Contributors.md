@@ -16,3 +16,4 @@ You can contact me at my email: dangvd at gmail.com
 * [Herzenschein](https://github.com/herzenschein): Updated CMake build/install instructions
 * [Attacktive](https://github.com/Attacktive): Added [bouncing launcher icon animation effect](https://github.com/dangvd/crystal-dock/issues/116)
 * [drbytes](https://github.com/drbytes): Added core part of [Trashcan component](https://github.com/dangvd/crystal-dock/issues/106) and [Volume Control component](https://github.com/dangvd/crystal-dock/issues/169)
+* [YukariChiba](https://github.com/YukariChiba): Some clean-up for CMake build file
