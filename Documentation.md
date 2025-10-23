@@ -91,6 +91,21 @@ Right-click on a program icon to bring up its context menu to:
 ![Edit Launchers](https://github.com/dangvd/crystal-dock/raw/main/images/edit-launchers.jpg)
 * Access the task manager settings dialog: from here you can set, for example, whether you only want to show the tasks from the current virtual desktop.
 
+## Trash
+
+This allows the user to quickly access the Trash (Bin) as well as empty it.
+
+## Wi-Fi Manager
+
+This allows the user to scan for Wi-Fi networks and connect/disconnect them.
+
+## Volume Control
+
+This allows the user to set the volume level or mute/unmute it.
+
+## Version Checker
+
+This periodically (hourly or daily) checks if a new version has been released and notifies the user. It also warns the user if they are using an Alpha/Beta version.
 
 ## Clock
 
