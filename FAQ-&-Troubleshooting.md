@@ -14,7 +14,13 @@ Disabling this option in Kvantum settings should fix the problem: Blur explicitl
 
 You need to restart the dock for the change to take effect.
 
-**3. Something is not working ?**
+**3. How to fix: When using a Kvantum theme, Crystal Dock's dialogs have transparent background ?**
+
+Adding crystal-dock to the list of Opaque Apps in Kvantum settings should fix it.
+
+You need to restart the dock for the change to take effect.
+
+**4. Something is not working ?**
 
 The first step is to run crystal-dock from a terminal and see what error it outputs. Then create a bug on https://github.com/dangvd/crystal-dock/issues with the details.
 
