@@ -2,7 +2,7 @@
 
 Crystal Dock is a Qt app and it simply uses Qt's system icon theme. To set it:
 - On KDE Plasma and LXQt: you can simply set it in the System Settings
-- On other compositors (Hyprland, Labwc, Niri and Wayfire): you can use a tool such as qt6ct. If you use qt6ct, remember to add this line to /etc/environment file (or your compositor's environment file): 
+- On other compositors (Budgie, Hyprland, Labwc, Niri, Sway and Wayfire): you can use a tool such as qt6ct. If you use qt6ct, remember to add this line to /etc/environment file (or your compositor's environment file): 
 
 ```
 QT_QPA_PLATFORMTHEME=qt6ct
@@ -10,7 +10,7 @@ QT_QPA_PLATFORMTHEME=qt6ct
 
 **2. How to distribute Crystal Dock with a pre-set configuration ?**
 
-During the first run, if one of the directory in $XDG_CONFIG_DIRS contains a .crystal-dock-2 directory, that will be copied over to $HOME/.crystal-dock-2 before the dock starts.
+During the first run, if one of the directory in $XDG_CONFIG_DIRS contains a crystal-dock directory, that will be copied over to $XDG_CONFIG_HOME/crystal-dock before the dock starts.
 
 **3. How to fix: When using a Kvantum theme, there is a big blur rectangular area around the dock ?**
 
