@@ -4,13 +4,13 @@
 
 Crystal Dock is a cool dock (desktop panel) for Linux desktop, with the focus on attractive user interface, simplicity and cross-desktop support.
 
-The current version (version 2) supports Hyprland, KDE Plasma 6, Labwc, LXQt, Niri and Wayfire on Wayland. Other desktop environments and compositors will be considered when they run on Wayland and provide sufficient APIs. The previous version (version 1) supports KDE Plasma 5, GNOME, LXQt, Cinnamon and MATE on X11.
+The current version (version 2) supports Budgie, Hyprland, KDE Plasma 6, Labwc, LXQt, Niri, Sway and Wayfire on Wayland. Other desktop environments and compositors will be considered when they run on Wayland and provide sufficient APIs. The previous version (version 1) supports KDE Plasma 5, GNOME, LXQt, Cinnamon and MATE on X11.
 
 ## Main features
 
 * Smooth parabolic zooming and translucent effect
 * Four visual styles: Glass 3D, Glass 2D, Flat 2D and Metal 2D with various appearance settings
-* Supported components: Application Menu (Application Launcher), Launcher/Task Manager, Trash, Wi-Fi Manager, Volume Control, Version Checker, Clock and (on some environments) Pager
+* Supported components: Application Menu (Application Launcher), Launcher/Task Manager, Trash, Wi-Fi Manager, Volume Control, Battery Indicator, Keyboard Layout, Version Checker, Clock and (on some environments) Pager
 * Multiple docks support
 * Integration with various desktop environments / compositors: specific default launchers, special menu entries (e.g. Log Out)
 * Separate configs for separate desktop environments / compositors
@@ -52,6 +52,8 @@ Crystal Dock supports the following components:
 * Trash
 * Wi-Fi Manager
 * Volume Control
+* Battery Indicator
+* Keyboard Layout
 * Version Checker
 * Clock
 * Pager: only on KDE Plasma 6 and LXQt (KWin)
@@ -102,6 +104,14 @@ This allows the user to scan for Wi-Fi networks and connect/disconnect them.
 ## Volume Control
 
 This allows the user to set the volume level or mute/unmute it.
+
+## Battery Indicator
+
+This shows the battery level if the device has a battery.
+
+## Keyboard Layout
+
+This allows the user to select the keyboard layout to type in different languages.
 
 ## Version Checker
 
@@ -190,4 +200,4 @@ If there are multiple screens, this action will be displayed to allow the user t
 
 # Config location
 
-If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $HOME/.crystal-dock-2 for v2 and $HOME/.crystal-dock for v1.
+If you want to examine Crystal Dock's configs in the file manager, the location of the config directory is $XDG_CONFIG_HOME/crystal-dock (since v2.16) or $HOME/.crystal-dock-2 (until v2.15) or $HOME/.crystal-dock (for v1).
