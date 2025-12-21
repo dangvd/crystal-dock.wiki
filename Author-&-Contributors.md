@@ -11,7 +11,7 @@ You can contact me at my email: dangvd at gmail.com
 **Contributors**
 
 * [lomaster](https://github.com/factrc): Fixed [a high DPI bug](https://github.com/dangvd/crystal-dock/issues/32)
-* [Ludgie](https://github.com/ludg1e): Fixed [a QDBus Fedora bug](https://github.com/dangvd/crystal-dock/issues/41)
+* [Ludgie](https://github.com/ludgie): Fixed [a QDBus Fedora bug](https://github.com/dangvd/crystal-dock/issues/41)
 * [dwconsulting](https://github.com/dwconsulting): Helped with fixing [App Id matching bug](https://github.com/dangvd/crystal-dock/issues/56) and adding build dependencies on Fedora
 * [Herzenschein](https://github.com/herzenschein): Updated CMake build/install instructions
 * [Attacktive](https://github.com/Attacktive): Added [bouncing launcher icon animation effect](https://github.com/dangvd/crystal-dock/issues/116)
