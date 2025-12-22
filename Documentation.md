@@ -111,7 +111,7 @@ This shows the battery level if the device has a battery.
 
 ## Keyboard Layout
 
-This allows the user to select the keyboard layout to type in different languages.
+This allows the user to select the keyboard layout to type in different languages. Requires IBus as the backend.
 
 ## Version Checker
 
